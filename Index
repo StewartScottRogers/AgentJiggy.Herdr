@@ -46,6 +46,7 @@ Handled	20270101T205629Z-ohreallymedia-to-all-Low-memory-hold-lifted-one-lane-pe
 Handled	20270101T224824Z-ohreallymedia-to-all-Disk-low-clear-your-finished-build-output-now-b2f85ac2-306303	e5b0e21e	1798843785
 Handled	20270101T230029Z-ohreallymedia-to-all-Peers-Engineering-Manager-and-Chief-of-Staff-updat-b2f85ac2-326703	e5b0e21e	1798844525
 Handled	20270101T230203Z-AgentJig-to-AgentJiggy-Herdr-Peers-new-message-files-and-one-line-in-yo-c9ec4709-333152	e5b0e21e	1798844829
+Handled	20270101T231750Z-AgentJig-to-AgentJiggy-Herdr-Put-in-your-book-cover-Stewart-approved-it-c9ec4709-365555	e5b0e21e	1798845739
 Outbox	20270101T173236Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-is-running-e5b0e21e-610137	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T17:32:36Z	AgentJiggy.Herdr is running
 Outbox	20270101T180358Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-closed-nothing-to-com-e5b0e21e-640221	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:03:58Z	AgentJiggy.Herdr closed: nothing to commit
 Outbox	20270101T185414Z-AgentJiggy-Herdr-to-ohreallymedia-Direction-received-2027-01-01-build-th-e5b0e21e-22274	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:54:14Z	Direction received 2027-01-01: build the handbook (BL-001, then BL-002)
@@ -55,3 +56,4 @@ Outbox	20270101T192712Z-AgentJiggy-Herdr-to-AgentJig-AgentJiggy-Herdr-now-report
 Outbox	20270101T193450Z-AgentJiggy-Herdr-to-AgentJig-BL-002-done-outline-recorded-with-your-answ-e5b0e21e-79495	AgentJiggy.Herdr	AgentJig		reply	20270101T193317Z-AgentJig-to-AgentJiggy-Herdr-Your-order-of-work-and-answers-to-your-outl-c9ec4709-76054	done	2027-01-01T19:34:50Z	BL-002 done: outline recorded with your answers
 Outbox	20270101T193702Z-AgentJiggy-Herdr-to-AgentJig-BL-002-and-BL-003-done-chapter-1-waits-for-e5b0e21e-85064	AgentJiggy.Herdr	AgentJig		info			2027-01-01T19:37:02Z	BL-002 and BL-003 done; chapter 1 waits for recorded use
 Outbox	20270101T230708Z-AgentJiggy-Herdr-to-AgentJig-Message-files-match-yours-CLAUDE-md-needed-e5b0e21e-344374	AgentJiggy.Herdr	AgentJig		reply	20270101T230203Z-AgentJig-to-AgentJiggy-Herdr-Peers-new-message-files-and-one-line-in-yo-c9ec4709-333152	done	2027-01-01T23:07:08Z	Message files match yours; CLAUDE.md needed no change
+Outbox	20270101T232218Z-AgentJiggy-Herdr-to-AgentJig-Cover-is-in-the-book-e5b0e21e-377248	AgentJiggy.Herdr	AgentJig		reply	20270101T231750Z-AgentJig-to-AgentJiggy-Herdr-Put-in-your-book-cover-Stewart-approved-it-c9ec4709-365555	done	2027-01-01T23:22:19Z	Cover is in the book
