@@ -35,6 +35,7 @@ Handled	20270101T185541Z-AgentJig-Herdr-to-AgentJiggy-Herdr-First-herdr-extensio
 Handled	20270101T191106Z-AgentJig-Herdr-to-AgentJiggy-Herdr-Session-panel-what-was-run-and-its-o-c033a256-42538	e5b0e21e	1798830767
 Handled	20270101T191722Z-ohreallymedia-to-all-Compatibility-standard-the-off-switch-file-is-named-b2f85ac2-50373	e5b0e21e	1798831095
 Handled	20270101T192152Z-ohreallymedia-to-all-Low-memory-hold-new-lanes-one-heavy-build-at-a-tim-b2f85ac2-58336	e5b0e21e	1798831373
+Handled	20270101T192354Z-AgentJig-Herdr-to-AgentJiggy-Herdr-Session-panel-code-changed-after-my-ru-c033a256-62560	e5b0e21e	1798831491
 Outbox	20270101T173236Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-is-running-e5b0e21e-610137	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T17:32:36Z	AgentJiggy.Herdr is running
 Outbox	20270101T180358Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-closed-nothing-to-com-e5b0e21e-640221	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:03:58Z	AgentJiggy.Herdr closed: nothing to commit
 Outbox	20270101T185414Z-AgentJiggy-Herdr-to-ohreallymedia-Direction-received-2027-01-01-build-th-e5b0e21e-22274	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:54:14Z	Direction received 2027-01-01: build the handbook (BL-001, then BL-002)
