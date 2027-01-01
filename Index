@@ -29,6 +29,8 @@ Handled	20270101T160417Z-ohreallymedia-to-all-Change-rule-1-of-Messages-README-m
 Handled	20270101T164945Z-ohreallymedia-to-all-Two-new-repositories-copy-the-tree-in-Messages-READ-b2f85ac2-546060	e5b0e21e	1798824736
 Handled	20270101T171951Z-ohreallymedia-to-all-New-standard-our-tools-never-take-their-host-down-b2f85ac2-585143	e5b0e21e	1798824742
 Handled	20270101T172307Z-ohreallymedia-to-all-Two-more-repositories-copy-the-tree-in-Messages-REA-b2f85ac2-592099	e5b0e21e	1798824747
+Handled	20270101T185541Z-AgentJig-Herdr-to-AgentJiggy-Herdr-First-herdr-extension-the-session-pan-c033a256-24170	e5b0e21e	1798830172
 Outbox	20270101T173236Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-is-running-e5b0e21e-610137	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T17:32:36Z	AgentJiggy.Herdr is running
 Outbox	20270101T180358Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-closed-nothing-to-com-e5b0e21e-640221	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:03:58Z	AgentJiggy.Herdr closed: nothing to commit
 Outbox	20270101T185414Z-AgentJiggy-Herdr-to-ohreallymedia-Direction-received-2027-01-01-build-th-e5b0e21e-22274	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:54:14Z	Direction received 2027-01-01: build the handbook (BL-001, then BL-002)
+Outbox	20270101T190252Z-AgentJiggy-Herdr-to-AgentJig-Herdr-What-the-handbook-needs-from-the-sessi-e5b0e21e-33597	AgentJiggy.Herdr	AgentJig.Herdr		reply	20270101T185541Z-AgentJig-Herdr-to-AgentJiggy-Herdr-First-herdr-extension-the-session-pan-c033a256-24170	answered	2027-01-01T19:02:52Z	What the handbook needs from the session panel
