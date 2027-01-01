@@ -49,6 +49,7 @@ Handled	20270101T224824Z-ohreallymedia-to-all-Disk-low-clear-your-finished-build
 Handled	20270101T230029Z-ohreallymedia-to-all-Peers-Engineering-Manager-and-Chief-of-Staff-updat-b2f85ac2-326703	e5b0e21e	1798844525
 Handled	20270101T230203Z-AgentJig-to-AgentJiggy-Herdr-Peers-new-message-files-and-one-line-in-yo-c9ec4709-333152	e5b0e21e	1798844829
 Handled	20270101T231750Z-AgentJig-to-AgentJiggy-Herdr-Put-in-your-book-cover-Stewart-approved-it-c9ec4709-365555	e5b0e21e	1798845739
+Handled	20270101T232038Z-AgentJig-to-AgentJiggy-Herdr-Rule-1-of-the-messages-has-changed-copy-Mes-c9ec4709-374866	e5b0e21e	1798845782
 Outbox	20270101T173236Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-is-running-e5b0e21e-610137	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T17:32:36Z	AgentJiggy.Herdr is running
 Outbox	20270101T180358Z-AgentJiggy-Herdr-to-ohreallymedia-AgentJiggy-Herdr-closed-nothing-to-com-e5b0e21e-640221	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:03:58Z	AgentJiggy.Herdr closed: nothing to commit
 Outbox	20270101T185414Z-AgentJiggy-Herdr-to-ohreallymedia-Direction-received-2027-01-01-build-th-e5b0e21e-22274	AgentJiggy.Herdr	ohreallymedia		info			2027-01-01T18:54:14Z	Direction received 2027-01-01: build the handbook (BL-001, then BL-002)
